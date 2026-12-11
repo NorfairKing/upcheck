@@ -1,5 +1,6 @@
 name:                upcheck
 version:             0.0.0.0
+license: MIT
 github:              "NorfairKing/upcheck"
 author:              "Tom Sydney Kerckhove"
 maintainer:          "syd@cs-syd.eu"

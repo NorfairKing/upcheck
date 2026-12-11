@@ -11,6 +11,8 @@ bug-reports:    https://github.com/NorfairKing/upcheck/issues
 author:         Tom Sydney Kerckhove
 maintainer:     syd@cs-syd.eu
 copyright:      Copyright (c) 2020 Tom Sydney Kerckhove
+license:        MIT
+license-file:   LICENSE
 build-type:     Simple
 extra-source-files:
     options.nix

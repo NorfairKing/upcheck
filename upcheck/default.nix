@@ -24,6 +24,6 @@ mkDerivation {
   ];
   testToolDepends = [ sydtest-discover ];
   homepage = "https://github.com/NorfairKing/upcheck#readme";
-  license = "unknown";
+  license = lib.licenses.mit;
   mainProgram = "upcheck";
 }
